@@ -139,7 +139,6 @@ char* search_file(char *searching_dir, char *searched_string)
 int main(int argc, char **argv)
 {
 
-    struct stat st;
 
     char* searching_dir = NULL;
     char* searched_string = NULL;
